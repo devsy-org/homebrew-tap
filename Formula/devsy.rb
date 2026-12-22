@@ -1,33 +1,33 @@
 class Devsy < Formula
   desc "Standardized dev workspaces across Docker, Kubernetes, cloud, and SSH"
   homepage "https://www.devsy.sh"
-  version "1.27.1"
+  version "1.29.0"
   license "MPL-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.27.1/devsy-darwin-arm64"
-      sha256 "1fb576ce577210d8935c2f53c6e8005900ababf06cab404e17e4f242b1a70438"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.29.0/devsy-darwin-arm64-homebrew", using: :nounzip
+      sha256 "7100b7179ba2534433652d6dafcb2a371d550b46801842ad31286010fd67826c"
     end
     on_intel do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.27.1/devsy-darwin-amd64"
-      sha256 "7fd018a8d0c556b0f3f30220c4da0b1053024f68760625de79cee0be56012179"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.29.0/devsy-darwin-amd64-homebrew", using: :nounzip
+      sha256 "6a178905b9f6ad0c897eaaa9edd86ceac929a1efc01c0a2c18c8fce503b003d2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.27.1/devsy-linux-arm64"
-      sha256 "7c1c380b7e5a95aa9f4f974f1e27eb4a2f02d3bd784f57db9b011037a6c5c36a"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.29.0/devsy-linux-arm64-homebrew", using: :nounzip
+      sha256 "28e4e498c677d1e190c1ab9991dca0fb381092fa2e4591922c66c292e47e450d"
     end
     on_intel do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.27.1/devsy-linux-amd64"
-      sha256 "2be0800ab69b8f53c67ff9e668364b332cd4aa5952a3d3a36d8914ddf7ebd541"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.29.0/devsy-linux-amd64-homebrew", using: :nounzip
+      sha256 "d8cdda7d430b5a824f9e4304a4eb71cd0c557d67490c3e8ac92d71f38dda7677"
     end
   end
 
   def install
-    bin.install Dir["devsy-*"].first => "devsy"
+    bin.install Dir["devsy-*-homebrew"].first => "devsy"
   end
 
   test do
