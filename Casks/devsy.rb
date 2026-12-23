@@ -1,9 +1,9 @@
 cask "devsy" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.30.1"
-  sha256 arm:   "9fcedac5fb5753b95be51ca40e3708e0a1410e25453ab723800cbcaf5f19b7cd",
-         intel: "1bb42baec941d378acb5ad4de3091680b60530f20d010da34cf2e63f975ef8b5"
+  version "1.30.2"
+  sha256 arm:   "dda224c751196de262d438464a70aa6dca764cd66c09f631aed850df98cdc688",
+         intel: "a20676a5d4456433d557be9ad2967d35eb3468e32edca7731ea9450961b4a62a"
 
   url "https://github.com/devsy-org/devsy/releases/download/v#{version}/Devsy_mac_#{arch}.dmg"
   name "Devsy"
