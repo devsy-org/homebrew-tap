@@ -1,28 +1,28 @@
 class Devsy < Formula
   desc "Standardized dev workspaces across Docker, Kubernetes, cloud, and SSH"
   homepage "https://www.devsy.sh"
-  version "1.35.1"
+  version "1.36.0"
   license "MPL-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.35.1/devsy-darwin-arm64-homebrew-compressed.gz", using: :nounzip
-      sha256 "2f95ba52a849402bd637c8e84c2e4677b7658ed9b891b95354526eea1f963eb9"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.36.0/devsy-darwin-arm64-homebrew-compressed.gz", using: :nounzip
+      sha256 "f4d1420715c806198e42ecd419a7e79a94207e7910bd68c20f019c84a36f8fcb"
     end
     on_intel do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.35.1/devsy-darwin-amd64-homebrew-compressed.gz", using: :nounzip
-      sha256 "4602273059f3ec2f9a9330e16e25d9ce8e67414d0a8b6a627cf0214ef35d4834"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.36.0/devsy-darwin-amd64-homebrew-compressed.gz", using: :nounzip
+      sha256 "56e4282e5cf2a79e535ab8041b0338df2b97a76c73ad51e415cb7586014bd777"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.35.1/devsy-linux-arm64-homebrew-compressed.gz", using: :nounzip
-      sha256 "7fb4b42e19acf1b7ce4a38fea5a5bf3e10dd4170c53c15bf4e85755679f9e4b8"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.36.0/devsy-linux-arm64-homebrew-compressed.gz", using: :nounzip
+      sha256 "1b58e9b9d3cc86720cc7a557bc30e9432c3fe4a8fc5aeef37409a9d4f50bb2dd"
     end
     on_intel do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.35.1/devsy-linux-amd64-homebrew-compressed.gz", using: :nounzip
-      sha256 "57863ce7dc3d2db57fbe7f15facf77c438e9562a15b1a946fefcf842b261b056"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.36.0/devsy-linux-amd64-homebrew-compressed.gz", using: :nounzip
+      sha256 "7a92a64adeea38bb0b92b116a2091fa4073dbae4d9adc4d5932c73a52e6c6c67"
     end
   end
 

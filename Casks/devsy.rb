@@ -1,5 +1,5 @@
 cask "devsy" do
-  version "1.35.1"
+  version "1.36.0"
 
   name "Devsy"
   desc "Standardized dev workspaces across Docker, Kubernetes, cloud, and SSH"
@@ -8,8 +8,8 @@ cask "devsy" do
   on_macos do
     arch arm: "arm64", intel: "x64"
 
-    sha256 arm:   "ace5e5eb2db15349882f6b0181aecbbf8b001f5d20ecbdbde54f8479e88e50e7",
-           intel: "aa3f1d8f63c7557fc19481dcdf7e1804e954d5bddb754b86fb23bd6f7809e103"
+    sha256 arm:   "bb3192512aa1f940ab89164ba49a2d62e32c65de679dc8d7658b7e70e83f974b",
+           intel: "285a5434d947f5bc68b0bb4f0dfa1156b4264342cb5635e7e44bcaadac307748"
 
     url "https://github.com/devsy-org/devsy/releases/download/v#{version}/Devsy_mac_#{arch}.dmg"
 
@@ -26,7 +26,7 @@ cask "devsy" do
   on_linux do
     depends_on arch: :x86_64
 
-    sha256 "7898198d562b9a36a2bc32d5568742f15121926d87bf9cf484ba941b54cb4ae5"
+    sha256 "821df85f4d2d7f694fa13c45410b71d082642b9537b2cc621ffc3b023af5dc09"
 
     url "https://github.com/devsy-org/devsy/releases/download/v#{version}/Devsy_linux_x86_64.AppImage"
 
