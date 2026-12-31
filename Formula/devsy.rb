@@ -1,28 +1,28 @@
 class Devsy < Formula
   desc "Standardized dev workspaces across Docker, Kubernetes, cloud, and SSH"
   homepage "https://www.devsy.sh"
-  version "1.41.0"
+  version "1.42.0"
   license "MPL-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.41.0/devsy-darwin-arm64-homebrew-compressed.gz", using: :nounzip
-      sha256 "80d81a78bb6f223b1312adfa830727ee8b9bfd907d7a354269d2af87efe2f9f6"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.42.0/devsy-darwin-arm64-homebrew-compressed.gz", using: :nounzip
+      sha256 "f7cdb47b4752613b4a144229760fa54bfc59016a14f49aee73d5c1f8385e9ba9"
     end
     on_intel do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.41.0/devsy-darwin-amd64-homebrew-compressed.gz", using: :nounzip
-      sha256 "c178a8019f0c823078af8eeb4e0b3710a7196c732262e5bc53e3feb754cc5ef6"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.42.0/devsy-darwin-amd64-homebrew-compressed.gz", using: :nounzip
+      sha256 "1c7e685d2506644db045c2649bdf8460b0a9744dd216a9c518cb803fdc4b9b92"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.41.0/devsy-linux-arm64-homebrew-compressed.gz", using: :nounzip
-      sha256 "627754e306f409d1dae580c7ebc0fa0b1cd222dd9646ac27e843013a7575c3ba"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.42.0/devsy-linux-arm64-homebrew-compressed.gz", using: :nounzip
+      sha256 "6e346a2778e27c73b12084a2133e0b10c30ebaa2d7a15d47b0915c72e6ea0e47"
     end
     on_intel do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.41.0/devsy-linux-amd64-homebrew-compressed.gz", using: :nounzip
-      sha256 "a4d2c5cbd56ab53c936c140e5da7f83924d6fb0cb93c712973f46f31801b5ccc"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.42.0/devsy-linux-amd64-homebrew-compressed.gz", using: :nounzip
+      sha256 "39709cbabcc6d9a3f45a2d24a7a80e1415fcaf6f019a2a84bd9f52abf65b24e5"
     end
   end
 
