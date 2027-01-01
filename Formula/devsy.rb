@@ -1,28 +1,28 @@
 class Devsy < Formula
   desc "Standardized dev workspaces across Docker, Kubernetes, cloud, and SSH"
   homepage "https://www.devsy.sh"
-  version "1.44.0"
+  version "1.45.0"
   license "MPL-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.44.0/devsy-darwin-arm64-homebrew-compressed.gz", using: :nounzip
-      sha256 "518abed1b913277f675d87bc73de69e308780d16770139f11bfd4aa3bb0ddf45"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.45.0/devsy-darwin-arm64-homebrew-compressed.gz", using: :nounzip
+      sha256 "1512cf92ab044ffbde2eb56ec8396f13cac6704b01d081066b4b34d63b1c0095"
     end
     on_intel do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.44.0/devsy-darwin-amd64-homebrew-compressed.gz", using: :nounzip
-      sha256 "370a04034f7fef61d98ba1f846b26b534afa2298262e1fc81b45902cc2345de6"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.45.0/devsy-darwin-amd64-homebrew-compressed.gz", using: :nounzip
+      sha256 "363edbcbc559d43f05da033393633a578744c7e0ab90a6dd1d7151721fb244fe"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.44.0/devsy-linux-arm64-homebrew-compressed.gz", using: :nounzip
-      sha256 "38712f9bf6a0710ab0db16af5456daa5a0f4d49e8b00a8870019a942d5ef2412"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.45.0/devsy-linux-arm64-homebrew-compressed.gz", using: :nounzip
+      sha256 "542cba4722c98f1b5dc153fc385a0aa6530ec9e2273f357b6b7b12f375929ba3"
     end
     on_intel do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.44.0/devsy-linux-amd64-homebrew-compressed.gz", using: :nounzip
-      sha256 "260aa3d7f2f42db2090f6ace2c101ca251af07f3dabb607f4b4989e7ea30a17d"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.45.0/devsy-linux-amd64-homebrew-compressed.gz", using: :nounzip
+      sha256 "1855c1614f43a42109b5019b23db12ee92defc6de3d5c30feb245e07df751a5d"
     end
   end
 
