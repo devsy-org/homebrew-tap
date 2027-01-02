@@ -1,28 +1,28 @@
 class Devsy < Formula
   desc "Standardized dev workspaces across Docker, Kubernetes, cloud, and SSH"
   homepage "https://www.devsy.sh"
-  version "1.46.0"
+  version "1.47.0"
   license "MPL-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.46.0/devsy-darwin-arm64-homebrew-compressed.gz", using: :nounzip
-      sha256 "b0d4e668e96271031e7391fd46cff52908d9ccebec0544fb9441517c4e32e34b"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.47.0/devsy-darwin-arm64-homebrew-compressed.gz", using: :nounzip
+      sha256 "dac7114c01d8b8312e1c16b4511888d41c8eab65f0f43d9f592ea2720d146ac1"
     end
     on_intel do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.46.0/devsy-darwin-amd64-homebrew-compressed.gz", using: :nounzip
-      sha256 "e90e55ab43765cb5bbadb629f4d90312e804c0949427d6ad7a8391a733c4d09f"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.47.0/devsy-darwin-amd64-homebrew-compressed.gz", using: :nounzip
+      sha256 "1d7c94218e787332c1205d700f0cbfcc71f622ea120a9264309e63a0a5d8186b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.46.0/devsy-linux-arm64-homebrew-compressed.gz", using: :nounzip
-      sha256 "86ba34e1ce5687ff433371a6f47bc870284fb115b8e9ce84fe0ffa22dfe219f3"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.47.0/devsy-linux-arm64-homebrew-compressed.gz", using: :nounzip
+      sha256 "bc3500abb114dc5c63616b2fd8a5408a2de8c6a556c1632eca3a9e0f8174b201"
     end
     on_intel do
-      url "https://github.com/devsy-org/devsy/releases/download/v1.46.0/devsy-linux-amd64-homebrew-compressed.gz", using: :nounzip
-      sha256 "e4127510ca3b02bfeaa8931ced9b2e16592f0804c10f10f860a5817681c4dc31"
+      url "https://github.com/devsy-org/devsy/releases/download/v1.47.0/devsy-linux-amd64-homebrew-compressed.gz", using: :nounzip
+      sha256 "599d0b9da52ae90d0ea8a02b6aa46bdced5603870f5441d09698abed1954fc5d"
     end
   end
 
